@@ -1,0 +1,14 @@
+{
+  "python": "3.10.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seeds": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "horizon": 14,
+  "tests_passed": true,
+  "experiments_seconds": 1.28
+}
