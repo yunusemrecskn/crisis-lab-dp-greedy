@@ -1,0 +1,11 @@
+id,name,x,y,population,daily_demand,initial_stock,priority
+K000,Tech Harbor 01,540,620,1000,200,200,2
+K001,Science Ridge 01,690,170,1000,200,400,3
+K002,Green Valley 01,320,80,1000,200,200,1
+K003,Arts Quarter 01,640,170,1000,200,400,1
+K004,Harmony Bay 01,360,930,1000,200,0,3
+K005,Civic Square 01,970,310,1000,200,0,2
+K006,Tech Harbor 02,550,930,1000,200,0,2
+K007,Science Ridge 02,730,400,1000,200,0,2
+K008,Green Valley 02,780,600,1000,200,200,1
+K009,Arts Quarter 02,470,430,1000,200,400,1

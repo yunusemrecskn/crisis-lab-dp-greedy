@@ -1,0 +1,37 @@
+{
+  "tier": "small",
+  "fictional": true,
+  "horizon_days": 14,
+  "seeds": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "scenarios": [
+    "baseline",
+    "earthquake_mild",
+    "earthquake_moderate",
+    "earthquake_severe"
+  ],
+  "procurement_budget": 200,
+  "counts": {
+    "communities": 10,
+    "warehouses": 2,
+    "roads": 61,
+    "packages": 24,
+    "repair_jobs": 36
+  },
+  "source": "CrisisLab (CEN336E) data/small + SocietyLab community labels",
+  "parameters": {
+    "minutes_per_map_unit": "3/20",
+    "loading_min": 60,
+    "priority_shares": {
+      "3": 0.25,
+      "2": 0.35,
+      "1": 0.4
+    }
+  },
+  "disclaimer": "Nova ve tüm sayılar kurgusaldır; gerçek bir yerin veya afetin modeli değildir."
+}
